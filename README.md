@@ -18,16 +18,16 @@ This project is a four-wheel robot car controlled by an **ESP32**. The ESP32 cre
 
 ## Features
 
-<table width="100%">
-<tr><th width="28%" align="center">Feature</th><th width="72%" align="center">Description</th></tr>
-<tr><td><b>Manual Mode</b></td><td>Drive forward, backward, left and right from on-screen buttons or the keyboard. A slider sets the speed.</td></tr>
-<tr><td><b>Obstacle Avoiding Mode</b></td><td>The sensor sweeps left and right while moving. If the path is blocked, the car backs up and turns to the more open side.</td></tr>
-<tr><td><b>Object Follower Mode</b></td><td>The car moves forward or backward to keep a set distance from an object in front of it.</td></tr>
-<tr><td><b>Return to Start</b></td><td>Records the manual drive and replays it backward. It is approximate because the wheels have no encoders.</td></tr>
-<tr><td><b>Safety Stop</b></td><td>In manual mode, the car stops for a close front obstacle or a lost connection.</td></tr>
-<tr><td><b>Live Dashboard</b></td><td>Shows distance, mode, speed, a 2D path map and a 3D view in real time.</td></tr>
-<tr><td><b>Lighting System</b></td><td>Headlight, pass flash, turn indicators and hazard lights.</td></tr>
-<tr><td><b>Wireless Update</b></td><td>New code can be uploaded over Wi-Fi (OTA) without a USB cable.</td></tr>
+<table align="center">
+<tr><th align="center">Feature</th><th align="center">Description</th></tr>
+<tr><td align="center"><b>Manual Mode</b></td><td align="left">Drive forward, backward, left and right from on-screen buttons or the keyboard. A slider sets the speed.</td></tr>
+<tr><td align="center"><b>Obstacle Avoiding Mode</b></td><td align="left">The sensor sweeps left and right while moving. If the path is blocked, the car backs up and turns to the more open side.</td></tr>
+<tr><td align="center"><b>Object Follower Mode</b></td><td align="left">The car moves forward or backward to keep a set distance from an object in front of it.</td></tr>
+<tr><td align="center"><b>Return to Start</b></td><td align="left">Records the manual drive and replays it backward. It is approximate because the wheels have no encoders.</td></tr>
+<tr><td align="center"><b>Safety Stop</b></td><td align="left">In manual mode, the car stops for a close front obstacle or a lost connection.</td></tr>
+<tr><td align="center"><b>Live Dashboard</b></td><td align="left">Shows distance, mode, speed, a 2D path map and a 3D view in real time.</td></tr>
+<tr><td align="center"><b>Lighting System</b></td><td align="left">Headlight, pass flash, turn indicators and hazard lights.</td></tr>
+<tr><td align="center"><b>Wireless Update</b></td><td align="left">New code can be uploaded over Wi-Fi (OTA) without a USB cable.</td></tr>
 </table>
 
 ## Block Diagram
@@ -40,36 +40,39 @@ This project is a four-wheel robot car controlled by an **ESP32**. The ESP32 cre
 
 ## Hardware
 
-<table width="100%">
-<tr><th width="30%" align="center">Component</th><th width="70%" align="center">Purpose</th></tr>
-<tr><td><b>ESP32 DevKit V1</b></td><td>Main controller and web server</td></tr>
-<tr><td><b>L298N</b></td><td>Drives the motors</td></tr>
-<tr><td><b>4 DC gear motors</b></td><td>Move the car</td></tr>
-<tr><td><b>4WD chassis and wheels</b></td><td>Body of the car</td></tr>
-<tr><td><b>HC-SR04</b></td><td>Measures distance</td></tr>
-<tr><td><b>SG90 servo</b></td><td>Rotates the distance sensor</td></tr>
-<tr><td><b>3 x BC547 transistor</b></td><td>Switch the LEDs using the small ESP32 signal</td></tr>
-<tr><td><b>3 x 1k resistor</b></td><td>Limit the transistor base current</td></tr>
-<tr><td><b>2 x white LED</b></td><td>Headlight</td></tr>
-<tr><td><b>4 x orange LED</b></td><td>Left and right indicators</td></tr>
-<tr><td><b>6 x 220 ohm resistor</b></td><td>Limit the LED current</td></tr>
-<tr><td><b>Mode button</b></td><td>Changes the driving mode</td></tr>
-<tr><td><b>Power switch</b></td><td>Turns the car on or off</td></tr>
-<tr><td><b>2 x 18650 cells</b></td><td>Power supply</td></tr>
-<tr><td><b>LM2596</b></td><td>Steps voltage down to 5V</td></tr>
+### Required Components
+
+<table align="center">
+<tr><th width="300" align="center">Component</th><th width="80" align="center">Qty</th><th width="520" align="center">Purpose</th></tr>
+<tr><td align="left">ESP32 DevKit V1</td><td align="center">1</td><td align="left">Controls the whole car and hosts the web dashboard</td></tr>
+<tr><td align="left">L298N motor driver</td><td align="center">1</td><td align="left">Sets motor direction and speed from ESP32 signals</td></tr>
+<tr><td align="left">DC gear motor</td><td align="center">4</td><td align="left">Turns each wheel to move and steer the car</td></tr>
+<tr><td align="left">4WD chassis with wheels</td><td align="center">1</td><td align="left">Holds the motors, battery and electronic parts</td></tr>
+<tr><td align="left">HC-SR04 ultrasonic sensor</td><td align="center">1</td><td align="left">Detects obstacles by measuring distance with sound</td></tr>
+<tr><td align="left">SG90 servo</td><td align="center">1</td><td align="left">Turns the sensor to scan left, center and right</td></tr>
+<tr><td align="left">BC547 transistor</td><td align="center">3</td><td align="left">Switches the LEDs on and off using ESP32 signals</td></tr>
+<tr><td align="left">1k ohm resistor</td><td align="center">3</td><td align="left">Protects the ESP32 pin and transistor base</td></tr>
+<tr><td align="left">White LED</td><td align="center">2</td><td align="left">Lights up the path as the headlight</td></tr>
+<tr><td align="left">Orange LED</td><td align="center">4</td><td align="left">Shows left turn, right turn and hazard signals</td></tr>
+<tr><td align="left">220 ohm resistor</td><td align="center">6</td><td align="left">Prevents the LEDs from drawing too much current</td></tr>
+<tr><td align="left">Mode button</td><td align="center">1</td><td align="left">Switches between Manual, Avoid and Follow modes</td></tr>
+<tr><td align="left">Power switch</td><td align="center">1</td><td align="left">Connects or disconnects the battery power</td></tr>
+<tr><td align="left">18650 Li-ion cell</td><td align="center">2</td><td align="left">Rechargeable power source for the whole car</td></tr>
+<tr><td align="left">LM2596 buck converter</td><td align="center">1</td><td align="left">Steps battery voltage down to a stable 5V</td></tr>
 </table>
 
 ### Pin Connections
 
-<table width="100%">
-<tr><th width="50%" align="center">Part</th><th width="50%" align="center">GPIO</th></tr>
-<tr><td><b>Motor IN1, IN2, IN3, IN4</b></td><td>25, 26, 27, 14</td></tr>
-<tr><td><b>Motor ENA, ENB</b></td><td>16, 17</td></tr>
-<tr><td><b>Sensor Trig, Echo</b></td><td>18, 19</td></tr>
-<tr><td><b>Servo</b></td><td>13</td></tr>
-<tr><td><b>Headlight</b></td><td>32</td></tr>
-<tr><td><b>Left, Right indicator</b></td><td>21, 23</td></tr>
-<tr><td><b>Mode button</b></td><td>33</td></tr>
+<table align="center">
+<tr><th width="380" align="center">Part</th><th width="220" align="center">GPIO</th><th width="300" align="center">Direction</th></tr>
+<tr><td align="left">Motor IN1, IN2, IN3, IN4</td><td align="left">25, 26, 27, 14</td><td align="left">Output</td></tr>
+<tr><td align="left">Motor ENA, ENB</td><td align="left">16, 17</td><td align="left">Output (PWM)</td></tr>
+<tr><td align="left">Sensor Trig</td><td align="left">18</td><td align="left">Output</td></tr>
+<tr><td align="left">Sensor Echo</td><td align="left">19</td><td align="left">Input</td></tr>
+<tr><td align="left">Servo</td><td align="left">13</td><td align="left">Output (PWM)</td></tr>
+<tr><td align="left">Headlight</td><td align="left">32</td><td align="left">Output</td></tr>
+<tr><td align="left">Left, Right indicator</td><td align="left">21, 23</td><td align="left">Output</td></tr>
+<tr><td align="left">Mode button</td><td align="left">33</td><td align="left">Input</td></tr>
 </table>
 
 ### Circuit Diagram
@@ -91,9 +94,9 @@ This project is a four-wheel robot car controlled by an **ESP32**. The ESP32 cre
 
 ## Hardware Gallery
 
-<table width="100%">
-<tr><th width="50%">Left Side View</th><th width="50%">Right Side View</th></tr>
-<tr><td><img src="Hardware_Images/Left_Side_View.jpg" width="100%" alt="Left side"></td><td><img src="Hardware_Images/Right_Side_View.jpg" width="100%" alt="Right side"></td></tr>
+<table align="center">
+<tr><th align="center">Left Side View</th><th align="center">Right Side View</th></tr>
+<tr><td align="center"><img src="Hardware_Images/Left_Side_View.jpg" width="100%" alt="Left side"></td><td align="center"><img src="Hardware_Images/Right_Side_View.jpg" width="100%" alt="Right side"></td></tr>
 </table>
 
 ## Dashboard
@@ -104,8 +107,8 @@ This project is a four-wheel robot car controlled by an **ESP32**. The ESP32 cre
 
 ## Project Videos
 
-<table width="100%">
-<tr><th width="50%" align="center">Obstacle Avoiding</th><th width="50%" align="center">Manual Control</th></tr>
+<table align="center">
+<tr><th align="center">Obstacle Avoiding</th><th align="center">Manual Control</th></tr>
 <tr><td align="center"><a href="PASTE_OBSTACLE_VIDEO_LINK">▶ Watch Video</a></td><td align="center"><a href="PASTE_MANUAL_VIDEO_LINK">▶ Watch Video</a></td></tr>
 </table>
 
@@ -113,24 +116,22 @@ This project is a four-wheel robot car controlled by an **ESP32**. The ESP32 cre
 
 1. Install the ESP32 board package in Arduino IDE.
 2. Install the libraries `ESP32Servo`, `NewPing` and `WebSockets`.
-3. In `Arduino_Code/Robot_Car/`, copy `secrets.example.h` to `secrets.h` and fill in your details.
+3. In `Robot_Car.ino`, enter your Wi-Fi details and set your own passwords.
 4. Upload `Robot_Car.ino`.
 5. Join the `Multi_Functional_Robot_Car` Wi-Fi and open `http://192.168.4.1`.
 
 ## Project Documentation
 
-📄 [**Project Description (PDF)**](Documentation/Project_Description.pdf): introduction, objectives, working principle, limitations and conclusion.
+📄 [**Project Description (PDF)**](Documentation/Project_Description.pdf)
 
 ## Author
 
 <div align="center">
 
 ### Md. Jewel Rana
-Department of Electrical and Electronic Engineering<br>
-Daffodil International University, Bangladesh
+Electrical and Electronic Engineering<br>
+Daffodil International University
 
-[GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](PASTE_LINKEDIN_LINK)
-
-⭐ If you find this project useful, consider giving it a star.
+[GitHub](https://github.com/jewelrana-eee) · [LinkedIn](PASTE_LINKEDIN_LINK)
 
 </div>
