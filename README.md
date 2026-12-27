@@ -102,14 +102,14 @@ This project is a four-wheel robot car controlled by an **ESP32**. The ESP32 cre
 ## Dashboard
 
 <div align="center">
-<img src="Dashboard/dashboard.png" width="320" alt="Web dashboard">
+<img src="Dashboard/Web_Dashboard.png" width="320" alt="Web dashboard">
 </div>
 
 ## Project Videos
 
 <table align="center">
 <tr><th align="center">Obstacle Avoiding</th><th align="center">Manual Control</th></tr>
-<tr><td align="center"><a href="PASTE_OBSTACLE_VIDEO_LINK">▶ Watch Video</a></td><td align="center"><a href="PASTE_MANUAL_VIDEO_LINK">▶ Watch Video</a></td></tr>
+<tr><td align="center"><a href="https://drive.google.com/file/d/1z_2uEqtTeb4HtGuVmCHgyxCo6ZdaR9in/view?usp=sharing">▶ Watch Video</a></td><td align="center"><a href="https://drive.google.com/file/d/1OkUt4_0AT5IVTeqj9aW9ojmqVF3FMt_x/view?usp=sharing">▶ Watch Video</a></td></tr>
 </table>
 
 ## Getting Started
