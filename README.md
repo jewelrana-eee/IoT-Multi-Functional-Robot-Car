@@ -99,7 +99,7 @@ This project is a four-wheel robot car controlled by an **ESP32**. The ESP32 cre
 ## Dashboard
 
 <div align="center">
-<img src="Dashboard/dashboard.png" width="320" alt="Web dashboard">
+<img src="Dashboard/Web_Dashboard.png" width="320" alt="Web dashboard">
 </div>
 
 ## Project Videos
