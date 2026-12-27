@@ -20,14 +20,14 @@ This project is a four-wheel robot car controlled by an **ESP32**. The ESP32 cre
 
 <table align="center">
 <tr><th align="center">Feature</th><th align="center">Description</th></tr>
-<tr><td align="center"><b>Manual Mode</b></td><td align="left">Drive forward, backward, left and right from on-screen buttons or the keyboard. A slider sets the speed.</td></tr>
-<tr><td align="center"><b>Obstacle Avoiding Mode</b></td><td align="left">The sensor sweeps left and right while moving. If the path is blocked, the car backs up and turns to the more open side.</td></tr>
-<tr><td align="center"><b>Object Follower Mode</b></td><td align="left">The car moves forward or backward to keep a set distance from an object in front of it.</td></tr>
-<tr><td align="center"><b>Return to Start</b></td><td align="left">Records the manual drive and replays it backward. It is approximate because the wheels have no encoders.</td></tr>
-<tr><td align="center"><b>Safety Stop</b></td><td align="left">In manual mode, the car stops for a close front obstacle or a lost connection.</td></tr>
-<tr><td align="center"><b>Live Dashboard</b></td><td align="left">Shows distance, mode, speed, a 2D path map and a 3D view in real time.</td></tr>
-<tr><td align="center"><b>Lighting System</b></td><td align="left">Headlight, pass flash, turn indicators and hazard lights.</td></tr>
-<tr><td align="center"><b>Wireless Update</b></td><td align="left">New code can be uploaded over Wi-Fi (OTA) without a USB cable.</td></tr>
+<tr><td align="left"><b>Manual Mode</b></td><td align="left">Drive forward, backward, left and right from on-screen buttons or the keyboard. A slider sets the speed.</td></tr>
+<tr><td align="left"><b>Obstacle Avoiding Mode</b></td><td align="left">The sensor sweeps left and right while moving. If the path is blocked, the car backs up and turns to the more open side.</td></tr>
+<tr><td align="left"><b>Object Follower Mode</b></td><td align="left">The car moves forward or backward to keep a set distance from an object in front of it.</td></tr>
+<tr><td align="left"><b>Return to Start</b></td><td align="left">Records the manual drive and replays it backward. It is approximate because the wheels have no encoders.</td></tr>
+<tr><td align="left"><b>Safety Stop</b></td><td align="left">In manual mode, the car stops for a close front obstacle or a lost connection.</td></tr>
+<tr><td align="left"><b>Live Dashboard</b></td><td align="left">Shows distance, mode, speed, a 2D path map and a 3D view in real time.</td></tr>
+<tr><td align="left"><b>Lighting System</b></td><td align="left">Headlight, pass flash, turn indicators and hazard lights.</td></tr>
+<tr><td align="left"><b>Wireless Update</b></td><td align="left">New code can be uploaded over Wi-Fi (OTA) without a USB cable.</td></tr>
 </table>
 
 ## Block Diagram
@@ -61,18 +61,18 @@ This project is a four-wheel robot car controlled by an **ESP32**. The ESP32 cre
 <tr><td align="left">LM2596 buck converter</td><td align="center">1</td><td align="left">Steps battery voltage down to a stable 5V</td></tr>
 </table>
 
-### Pin Connections
+### Pin Mapping
 
 <table align="center">
 <tr><th width="380" align="center">Part</th><th width="220" align="center">GPIO</th><th width="300" align="center">Direction</th></tr>
-<tr><td align="left">Motor IN1, IN2, IN3, IN4</td><td align="left">25, 26, 27, 14</td><td align="left">Output</td></tr>
-<tr><td align="left">Motor ENA, ENB</td><td align="left">16, 17</td><td align="left">Output (PWM)</td></tr>
-<tr><td align="left">Sensor Trig</td><td align="left">18</td><td align="left">Output</td></tr>
-<tr><td align="left">Sensor Echo</td><td align="left">19</td><td align="left">Input</td></tr>
-<tr><td align="left">Servo</td><td align="left">13</td><td align="left">Output (PWM)</td></tr>
-<tr><td align="left">Headlight</td><td align="left">32</td><td align="left">Output</td></tr>
-<tr><td align="left">Left, Right indicator</td><td align="left">21, 23</td><td align="left">Output</td></tr>
-<tr><td align="left">Mode button</td><td align="left">33</td><td align="left">Input</td></tr>
+<tr><td align="left">Motor IN1, IN2, IN3, IN4</td><td align="center">25, 26, 27, 14</td><td align="left">Output</td></tr>
+<tr><td align="left">Motor ENA, ENB</td><td align="center">16, 17</td><td align="left">Output (PWM)</td></tr>
+<tr><td align="left">Sensor Trig</td><td align="center">18</td><td align="left">Output</td></tr>
+<tr><td align="left">Sensor Echo</td><td align="center">19</td><td align="left">Input</td></tr>
+<tr><td align="left">Servo</td><td align="center">13</td><td align="left">Output (PWM)</td></tr>
+<tr><td align="left">Headlight</td><td align="center">32</td><td align="left">Output</td></tr>
+<tr><td align="left">Left, Right indicator</td><td align="center">21, 23</td><td align="left">Output</td></tr>
+<tr><td align="left">Mode button</td><td align="center">33</td><td align="left">Input</td></tr>
 </table>
 
 ### Circuit Diagram
@@ -102,7 +102,7 @@ This project is a four-wheel robot car controlled by an **ESP32**. The ESP32 cre
 ## Dashboard
 
 <div align="center">
-<img src="Dashboard/Web_Dashboard.png" width="320" alt="Web dashboard">
+<img src="Dashboard/dashboard.png" width="320" alt="Web dashboard">
 </div>
 
 ## Project Videos
@@ -132,6 +132,6 @@ This project is a four-wheel robot car controlled by an **ESP32**. The ESP32 cre
 Electrical and Electronic Engineering<br>
 Daffodil International University
 
-[GitHub](https://github.com/jewelrana-eee) · [LinkedIn](PASTE_LINKEDIN_LINK)
+[GitHub](https://github.com/jewelrana-eee) · [LinkedIn](https://www.linkedin.com/in/md-jewel-rana1/)
 
 </div>
