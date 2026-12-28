@@ -6,7 +6,7 @@ An ESP32 robot car that you can drive from any web browser, or let drive itself.
 
 <img src="Hardware_Images/Front_View.jpg" width="420" alt="Front view of the robot car">
 
-[Overview](#system-overview) · [Features](#features) · [Block Diagram](#block-diagram) · [Hardware](#hardware) · [Working](#working-principle) · [Videos](#project-videos) · [Setup](#getting-started)
+[Overview](#system-overview) · [Features](#features) · [Block Diagram](#block-diagram) · [Hardware](#hardware) · [Working](#working-principle) · [Gallery](#hardware-gallery) · [Videos](#project-videos) · [Setup](#getting-started) · [Author](#author)
 
 </div>
 
